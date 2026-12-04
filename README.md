@@ -32,3 +32,7 @@ Technology and Accessories was the highest revenue-generating category.
 # Recommendations
 
 Prioritize technology and textbook promotions, introduce product bundles, strengthen customer loyalty programs and test marketing campaigns at high-performing stores.
+
+# Video Presentation
+
+[Watch my Capstone 2 presentation](Capstone2_Final_Compressed_0195.mp4)
