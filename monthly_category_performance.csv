@@ -1,0 +1,577 @@
+State,Year-Month,Category,Transactions,Revenue
+New Jersey,2022-01,Apparel and Merchandise,79,2734.63
+New Jersey,2022-01,Art Supplies,72,2329.35
+New Jersey,2022-01,Books (General),40,1294.95
+New Jersey,2022-01,Stationery and Supplies,100,1075.28
+New Jersey,2022-01,Technology & Accessories,110,49198.99
+New Jersey,2022-01,Textbooks,84,13964.31
+New Jersey,2022-02,Apparel and Merchandise,82,2588.93
+New Jersey,2022-02,Art Supplies,73,2151.06
+New Jersey,2022-02,Books (General),35,1083.28
+New Jersey,2022-02,Stationery and Supplies,106,1035.28
+New Jersey,2022-02,Technology & Accessories,98,38548.770000000004
+New Jersey,2022-02,Textbooks,97,17818.37
+New Jersey,2022-03,Apparel and Merchandise,87,2807.94
+New Jersey,2022-03,Art Supplies,70,2275.69
+New Jersey,2022-03,Books (General),39,1032.0
+New Jersey,2022-03,Stationery and Supplies,91,960.53
+New Jersey,2022-03,Technology & Accessories,100,44032.19
+New Jersey,2022-03,Textbooks,76,13671.36
+New Jersey,2022-04,Apparel and Merchandise,82,2867.61
+New Jersey,2022-04,Art Supplies,83,2558.89
+New Jersey,2022-04,Books (General),42,1220.38
+New Jersey,2022-04,Stationery and Supplies,97,981.29
+New Jersey,2022-04,Technology & Accessories,105,51715.26
+New Jersey,2022-04,Textbooks,107,19121.97
+New Jersey,2022-05,Apparel and Merchandise,94,3085.35
+New Jersey,2022-05,Art Supplies,76,2187.3
+New Jersey,2022-05,Books (General),32,759.83
+New Jersey,2022-05,Stationery and Supplies,102,1075.07
+New Jersey,2022-05,Technology & Accessories,94,45940.68
+New Jersey,2022-05,Textbooks,110,19988.79
+New Jersey,2022-06,Apparel and Merchandise,85,2877.84
+New Jersey,2022-06,Art Supplies,96,2503.78
+New Jersey,2022-06,Books (General),37,967.6800000000001
+New Jersey,2022-06,Stationery and Supplies,95,990.14
+New Jersey,2022-06,Technology & Accessories,99,41567.46
+New Jersey,2022-06,Textbooks,99,17961.65
+New Jersey,2022-07,Apparel and Merchandise,78,2331.16
+New Jersey,2022-07,Art Supplies,57,1662.99
+New Jersey,2022-07,Books (General),36,1040.05
+New Jersey,2022-07,Stationery and Supplies,107,1013.3199999999999
+New Jersey,2022-07,Technology & Accessories,101,47851.33
+New Jersey,2022-07,Textbooks,97,18197.62
+New Jersey,2022-08,Apparel and Merchandise,86,2632.69
+New Jersey,2022-08,Art Supplies,67,2135.79
+New Jersey,2022-08,Books (General),38,1121.12
+New Jersey,2022-08,Stationery and Supplies,111,1073.6299999999999
+New Jersey,2022-08,Technology & Accessories,96,49595.35
+New Jersey,2022-08,Textbooks,98,17346.33
+New Jersey,2022-09,Apparel and Merchandise,104,3594.17
+New Jersey,2022-09,Art Supplies,77,2158.38
+New Jersey,2022-09,Books (General),39,1188.22
+New Jersey,2022-09,Stationery and Supplies,95,997.18
+New Jersey,2022-09,Technology & Accessories,119,48304.49
+New Jersey,2022-09,Textbooks,119,21626.72
+New Jersey,2022-10,Apparel and Merchandise,93,2873.12
+New Jersey,2022-10,Art Supplies,71,2096.1
+New Jersey,2022-10,Books (General),41,1224.24
+New Jersey,2022-10,Stationery and Supplies,116,1210.3899999999999
+New Jersey,2022-10,Technology & Accessories,113,59427.12
+New Jersey,2022-10,Textbooks,94,16779.81
+New Jersey,2022-11,Apparel and Merchandise,89,2773.7
+New Jersey,2022-11,Art Supplies,73,2336.53
+New Jersey,2022-11,Books (General),35,1035.82
+New Jersey,2022-11,Stationery and Supplies,100,1002.7099999999999
+New Jersey,2022-11,Technology & Accessories,109,43442.75
+New Jersey,2022-11,Textbooks,110,19935.38
+New Jersey,2022-12,Apparel and Merchandise,85,2941.35
+New Jersey,2022-12,Art Supplies,82,2401.74
+New Jersey,2022-12,Books (General),45,1267.22
+New Jersey,2022-12,Stationery and Supplies,100,990.79
+New Jersey,2022-12,Technology & Accessories,103,56310.72
+New Jersey,2022-12,Textbooks,110,20552.93
+New Jersey,2023-01,Apparel and Merchandise,115,3843.62
+New Jersey,2023-01,Art Supplies,108,3711.06
+New Jersey,2023-01,Books (General),52,1378.19
+New Jersey,2023-01,Stationery and Supplies,150,1576.23
+New Jersey,2023-01,Technology & Accessories,185,91319.93
+New Jersey,2023-01,Textbooks,81,13610.61
+New Jersey,2023-02,Apparel and Merchandise,134,4186.87
+New Jersey,2023-02,Art Supplies,111,3110.29
+New Jersey,2023-02,Books (General),49,1671.72
+New Jersey,2023-02,Stationery and Supplies,143,1358.84
+New Jersey,2023-02,Technology & Accessories,151,67440.24
+New Jersey,2023-02,Textbooks,86,14047.56
+New Jersey,2023-03,Apparel and Merchandise,159,5342.08
+New Jersey,2023-03,Art Supplies,112,3450.73
+New Jersey,2023-03,Books (General),61,1653.45
+New Jersey,2023-03,Stationery and Supplies,122,1276.1399999999999
+New Jersey,2023-03,Technology & Accessories,160,75123.33
+New Jersey,2023-03,Textbooks,86,14683.69
+New Jersey,2023-04,Apparel and Merchandise,156,5170.08
+New Jersey,2023-04,Art Supplies,118,3727.08
+New Jersey,2023-04,Books (General),52,1371.15
+New Jersey,2023-04,Stationery and Supplies,167,1676.1399999999999
+New Jersey,2023-04,Technology & Accessories,148,63852.48
+New Jersey,2023-04,Textbooks,107,18298.29
+New Jersey,2023-05,Apparel and Merchandise,140,4679.51
+New Jersey,2023-05,Art Supplies,103,3536.7599999999998
+New Jersey,2023-05,Books (General),64,1916.18
+New Jersey,2023-05,Stationery and Supplies,151,1568.19
+New Jersey,2023-05,Technology & Accessories,143,66505.55
+New Jersey,2023-05,Textbooks,85,14805.64
+New Jersey,2023-06,Apparel and Merchandise,146,4767.79
+New Jersey,2023-06,Art Supplies,98,3063.83
+New Jersey,2023-06,Books (General),61,1739.07
+New Jersey,2023-06,Stationery and Supplies,160,1616.8
+New Jersey,2023-06,Technology & Accessories,135,56792.37
+New Jersey,2023-06,Textbooks,116,20224.04
+New Jersey,2023-07,Apparel and Merchandise,114,3442.52
+New Jersey,2023-07,Art Supplies,132,4289.24
+New Jersey,2023-07,Books (General),51,1576.64
+New Jersey,2023-07,Stationery and Supplies,132,1266.48
+New Jersey,2023-07,Technology & Accessories,156,68089.39
+New Jersey,2023-07,Textbooks,114,20158.71
+New Jersey,2023-08,Apparel and Merchandise,140,4383.84
+New Jersey,2023-08,Art Supplies,117,3733.75
+New Jersey,2023-08,Books (General),57,1625.66
+New Jersey,2023-08,Stationery and Supplies,155,1576.49
+New Jersey,2023-08,Technology & Accessories,162,74104.48
+New Jersey,2023-08,Textbooks,128,21779.68
+New Jersey,2023-09,Apparel and Merchandise,120,3514.33
+New Jersey,2023-09,Art Supplies,112,3751.57
+New Jersey,2023-09,Books (General),56,1494.66
+New Jersey,2023-09,Stationery and Supplies,147,1556.68
+New Jersey,2023-09,Technology & Accessories,141,62126.48
+New Jersey,2023-09,Textbooks,138,23237.07
+New Jersey,2023-10,Apparel and Merchandise,114,3852.23
+New Jersey,2023-10,Art Supplies,116,3691.15
+New Jersey,2023-10,Books (General),57,1455.64
+New Jersey,2023-10,Stationery and Supplies,161,1612.86
+New Jersey,2023-10,Technology & Accessories,166,73807.8
+New Jersey,2023-10,Textbooks,138,24296.15
+New Jersey,2023-11,Apparel and Merchandise,117,3694.99
+New Jersey,2023-11,Art Supplies,103,3203.04
+New Jersey,2023-11,Books (General),63,1660.1399999999999
+New Jersey,2023-11,Stationery and Supplies,145,1409.92
+New Jersey,2023-11,Technology & Accessories,169,73997.75
+New Jersey,2023-11,Textbooks,137,22682.87
+New Jersey,2023-12,Apparel and Merchandise,129,4105.33
+New Jersey,2023-12,Art Supplies,117,3718.36
+New Jersey,2023-12,Books (General),86,2389.4700000000003
+New Jersey,2023-12,Stationery and Supplies,156,1473.53
+New Jersey,2023-12,Technology & Accessories,189,74377.14
+New Jersey,2023-12,Textbooks,141,25431.88
+New Jersey,2024-01,Apparel and Merchandise,151,4817.58
+New Jersey,2024-01,Art Supplies,122,3458.5
+New Jersey,2024-01,Books (General),57,1963.6200000000001
+New Jersey,2024-01,Stationery and Supplies,154,1498.0
+New Jersey,2024-01,Technology & Accessories,158,71216.57
+New Jersey,2024-01,Textbooks,99,16317.9
+New Jersey,2024-02,Apparel and Merchandise,145,4825.79
+New Jersey,2024-02,Art Supplies,102,3115.65
+New Jersey,2024-02,Books (General),57,1510.79
+New Jersey,2024-02,Stationery and Supplies,114,1172.62
+New Jersey,2024-02,Technology & Accessories,155,72767.48
+New Jersey,2024-02,Textbooks,78,13307.45
+New Jersey,2024-03,Apparel and Merchandise,161,5280.6
+New Jersey,2024-03,Art Supplies,123,3911.8
+New Jersey,2024-03,Books (General),55,1489.23
+New Jersey,2024-03,Stationery and Supplies,173,1730.43
+New Jersey,2024-03,Technology & Accessories,152,64195.31
+New Jersey,2024-03,Textbooks,109,18623.84
+New Jersey,2024-04,Apparel and Merchandise,135,4568.99
+New Jersey,2024-04,Art Supplies,98,3352.04
+New Jersey,2024-04,Books (General),61,1798.1000000000001
+New Jersey,2024-04,Stationery and Supplies,145,1513.8999999999999
+New Jersey,2024-04,Technology & Accessories,139,66162.72
+New Jersey,2024-04,Textbooks,83,14480.09
+New Jersey,2024-05,Apparel and Merchandise,148,4826.79
+New Jersey,2024-05,Art Supplies,103,3228.52
+New Jersey,2024-05,Books (General),61,1739.07
+New Jersey,2024-05,Stationery and Supplies,162,1638.04
+New Jersey,2024-05,Technology & Accessories,138,57625.11
+New Jersey,2024-05,Textbooks,117,20419.34
+New Jersey,2024-06,Apparel and Merchandise,112,3383.52
+New Jersey,2024-06,Art Supplies,127,4124.55
+New Jersey,2024-06,Books (General),51,1576.64
+New Jersey,2024-06,Stationery and Supplies,130,1245.24
+New Jersey,2024-06,Technology & Accessories,153,67256.65
+New Jersey,2024-06,Textbooks,113,19963.41
+New Jersey,2024-07,Apparel and Merchandise,140,4383.84
+New Jersey,2024-07,Art Supplies,117,3733.75
+New Jersey,2024-07,Books (General),57,1625.66
+New Jersey,2024-07,Stationery and Supplies,155,1576.49
+New Jersey,2024-07,Technology & Accessories,162,74104.48
+New Jersey,2024-07,Textbooks,128,21779.68
+New Jersey,2024-08,Apparel and Merchandise,124,3649.35
+New Jersey,2024-08,Art Supplies,116,3859.18
+New Jersey,2024-08,Books (General),57,1512.36
+New Jersey,2024-08,Stationery and Supplies,153,1596.26
+New Jersey,2024-08,Technology & Accessories,147,63819.29
+New Jersey,2024-08,Textbooks,143,24033.97
+New Jersey,2024-09,Apparel and Merchandise,110,3717.21
+New Jersey,2024-09,Art Supplies,112,3583.54
+New Jersey,2024-09,Books (General),56,1437.94
+New Jersey,2024-09,Stationery and Supplies,155,1573.28
+New Jersey,2024-09,Technology & Accessories,160,72114.99
+New Jersey,2024-09,Textbooks,133,23499.25
+New Jersey,2024-10,Apparel and Merchandise,123,3878.19
+New Jersey,2024-10,Art Supplies,105,3355.59
+New Jersey,2024-10,Books (General),66,1777.57
+New Jersey,2024-10,Stationery and Supplies,147,1422.75
+New Jersey,2024-10,Technology & Accessories,175,76901.63
+New Jersey,2024-10,Textbooks,138,22897.19
+New Jersey,2024-11,Apparel and Merchandise,123,3922.13
+New Jersey,2024-11,Art Supplies,115,3565.81
+New Jersey,2024-11,Books (General),83,2272.04
+New Jersey,2024-11,Stationery and Supplies,154,1460.7
+New Jersey,2024-11,Technology & Accessories,183,71473.26
+New Jersey,2024-11,Textbooks,140,25217.56
+New Jersey,2024-12,Apparel and Merchandise,115,3843.62
+New Jersey,2024-12,Art Supplies,108,3711.06
+New Jersey,2024-12,Books (General),52,1378.19
+New Jersey,2024-12,Stationery and Supplies,150,1576.23
+New Jersey,2024-12,Technology & Accessories,185,91319.93
+New Jersey,2024-12,Textbooks,81,13610.61
+New Jersey,2025-01,Apparel and Merchandise,209,6914.1
+New Jersey,2025-01,Art Supplies,216,7115.14
+New Jersey,2025-01,Books (General),110,3106.02
+New Jersey,2025-01,Stationery and Supplies,274,2758.7599999999998
+New Jersey,2025-01,Technology & Accessories,228,116927.74
+New Jersey,2025-01,Textbooks,68,11736.5
+New Jersey,2025-02,Apparel and Merchandise,208,7147.27
+New Jersey,2025-02,Art Supplies,211,6680.95
+New Jersey,2025-02,Books (General),118,3690.68
+New Jersey,2025-02,Stationery and Supplies,268,2461.46
+New Jersey,2025-02,Technology & Accessories,199,102011.65
+New Jersey,2025-02,Textbooks,56,9110.07
+New Jersey,2025-03,Apparel and Merchandise,243,7673.55
+New Jersey,2025-03,Art Supplies,206,7049.18
+New Jersey,2025-03,Books (General),91,2891.68
+New Jersey,2025-03,Stationery and Supplies,265,2689.31
+New Jersey,2025-03,Technology & Accessories,234,101214.39
+New Jersey,2025-03,Textbooks,94,16565.13
+New Jersey,2025-04,Apparel and Merchandise,343,11098.65
+New Jersey,2025-04,Art Supplies,255,8657.47
+New Jersey,2025-04,Books (General),152,4396.16
+New Jersey,2025-04,Stationery and Supplies,360,3563.73
+New Jersey,2025-04,Technology & Accessories,180,85673.73
+New Jersey,2025-04,Textbooks,144,25236.5
+New Jersey,2025-05,Apparel and Merchandise,343,10778.87
+New Jersey,2025-05,Art Supplies,269,9305.02
+New Jersey,2025-05,Books (General),133,4135.8
+New Jersey,2025-05,Stationery and Supplies,374,3708.45
+New Jersey,2025-05,Technology & Accessories,160,77945.2
+New Jersey,2025-05,Textbooks,164,27991.82
+New Jersey,2025-06,Apparel and Merchandise,318,10067.61
+New Jersey,2025-06,Art Supplies,254,9059.73
+New Jersey,2025-06,Books (General),127,3646.86
+New Jersey,2025-06,Stationery and Supplies,393,4004.17
+New Jersey,2025-06,Technology & Accessories,181,85933.76
+New Jersey,2025-06,Textbooks,187,31809.35
+New Jersey,2025-07,Apparel and Merchandise,223,7230.5199999999995
+New Jersey,2025-07,Art Supplies,138,5018.29
+New Jersey,2025-07,Books (General),82,2480.25
+New Jersey,2025-07,Stationery and Supplies,229,2372.37
+New Jersey,2025-07,Technology & Accessories,217,113591.87
+New Jersey,2025-07,Textbooks,115,18403.8
+New Jersey,2025-08,Apparel and Merchandise,207,6692.03
+New Jersey,2025-08,Art Supplies,155,4799.21
+New Jersey,2025-08,Books (General),80,2073.08
+New Jersey,2025-08,Stationery and Supplies,242,2488.15
+New Jersey,2025-08,Technology & Accessories,234,113411.48
+New Jersey,2025-08,Textbooks,131,22460.04
+New Jersey,2025-09,Apparel and Merchandise,212,6959.82
+New Jersey,2025-09,Art Supplies,168,5455.85
+New Jersey,2025-09,Books (General),77,2291.91
+New Jersey,2025-09,Stationery and Supplies,232,2304.79
+New Jersey,2025-09,Technology & Accessories,238,127062.89
+New Jersey,2025-09,Textbooks,118,19374.52
+New Jersey,2025-10,Apparel and Merchandise,328,10520.89
+New Jersey,2025-10,Art Supplies,296,8754.77
+New Jersey,2025-10,Books (General),129,3972.07
+New Jersey,2025-10,Stationery and Supplies,377,3831.92
+New Jersey,2025-10,Technology & Accessories,422,192758.68
+New Jersey,2025-10,Textbooks,187,30992.13
+New Jersey,2025-11,Apparel and Merchandise,247,7972.29
+New Jersey,2025-11,Art Supplies,180,6032.24
+New Jersey,2025-11,Books (General),88,2454.2400000000002
+New Jersey,2025-11,Stationery and Supplies,223,2301.54
+New Jersey,2025-11,Technology & Accessories,250,110753.42
+New Jersey,2025-11,Textbooks,109,17439.6
+New Jersey,2025-12,Apparel and Merchandise,257,8036.52
+New Jersey,2025-12,Art Supplies,189,6384.2
+New Jersey,2025-12,Books (General),78,1932.69
+New Jersey,2025-12,Stationery and Supplies,227,2307.96
+New Jersey,2025-12,Technology & Accessories,281,131024.14
+New Jersey,2025-12,Textbooks,126,21308.49
+New York,2022-01,Apparel and Merchandise,66,2204.15
+New York,2022-01,Art Supplies,51,1130.99
+New York,2022-01,Books (General),24,776.97
+New York,2022-01,Stationery and Supplies,74,750.97
+New York,2022-01,Technology & Accessories,73,39954.0
+New York,2022-01,Textbooks,78,13818.45
+New York,2022-02,Apparel and Merchandise,70,2100.04
+New York,2022-02,Art Supplies,62,2062.65
+New York,2022-02,Books (General),30,731.95
+New York,2022-02,Stationery and Supplies,61,611.1899999999999
+New York,2022-02,Technology & Accessories,102,42526.89
+New York,2022-02,Textbooks,68,12230.25
+New York,2022-03,Apparel and Merchandise,64,2221.24
+New York,2022-03,Art Supplies,61,2170.59
+New York,2022-03,Books (General),27,708.84
+New York,2022-03,Stationery and Supplies,65,598.84
+New York,2022-03,Technology & Accessories,92,39688.98
+New York,2022-03,Textbooks,68,11754.91
+New York,2022-04,Apparel and Merchandise,64,2033.22
+New York,2022-04,Art Supplies,64,1636.3
+New York,2022-04,Books (General),27,886.95
+New York,2022-04,Stationery and Supplies,79,867.24
+New York,2022-04,Technology & Accessories,92,35307.23
+New York,2022-04,Textbooks,90,16149.08
+New York,2022-05,Apparel and Merchandise,68,2279.74
+New York,2022-05,Art Supplies,55,1423.49
+New York,2022-05,Books (General),34,773.17
+New York,2022-05,Stationery and Supplies,85,944.25
+New York,2022-05,Technology & Accessories,71,31033.0
+New York,2022-05,Textbooks,82,15351.57
+New York,2022-06,Apparel and Merchandise,54,2031.73
+New York,2022-06,Art Supplies,63,1865.67
+New York,2022-06,Books (General),40,1160.1
+New York,2022-06,Stationery and Supplies,69,744.98
+New York,2022-06,Technology & Accessories,89,40072.06
+New York,2022-06,Textbooks,80,14675.32
+New York,2022-07,Apparel and Merchandise,76,2559.57
+New York,2022-07,Art Supplies,61,1563.46
+New York,2022-07,Books (General),29,705.2
+New York,2022-07,Stationery and Supplies,74,792.52
+New York,2022-07,Technology & Accessories,84,35648.74
+New York,2022-07,Textbooks,81,14981.25
+New York,2022-08,Apparel and Merchandise,84,2524.1
+New York,2022-08,Art Supplies,57,1770.5900000000001
+New York,2022-08,Books (General),38,1285.69
+New York,2022-08,Stationery and Supplies,72,719.11
+New York,2022-08,Technology & Accessories,81,34570.42
+New York,2022-08,Textbooks,78,14182.619999999999
+New York,2022-09,Apparel and Merchandise,74,2406.0
+New York,2022-09,Art Supplies,50,1578.64
+New York,2022-09,Books (General),31,818.11
+New York,2022-09,Stationery and Supplies,68,634.62
+New York,2022-09,Technology & Accessories,84,40832.05
+New York,2022-09,Textbooks,82,14226.21
+New York,2022-10,Apparel and Merchandise,68,2328.83
+New York,2022-10,Art Supplies,67,2089.21
+New York,2022-10,Books (General),39,1063.93
+New York,2022-10,Stationery and Supplies,79,777.34
+New York,2022-10,Technology & Accessories,68,36294.78
+New York,2022-10,Textbooks,79,14342.89
+New York,2022-11,Apparel and Merchandise,63,1861.65
+New York,2022-11,Art Supplies,41,1238.07
+New York,2022-11,Books (General),33,765.78
+New York,2022-11,Stationery and Supplies,72,672.5
+New York,2022-11,Technology & Accessories,76,39487.17
+New York,2022-11,Textbooks,79,14377.52
+New York,2022-12,Apparel and Merchandise,64,2034.36
+New York,2022-12,Art Supplies,62,1632.79
+New York,2022-12,Books (General),29,807.86
+New York,2022-12,Stationery and Supplies,83,786.78
+New York,2022-12,Technology & Accessories,79,32015.46
+New York,2022-12,Textbooks,96,17729.21
+New York,2023-01,Apparel and Merchandise,118,3987.69
+New York,2023-01,Art Supplies,79,2492.74
+New York,2023-01,Books (General),36,965.95
+New York,2023-01,Stationery and Supplies,131,1463.1599999999999
+New York,2023-01,Technology & Accessories,133,63409.92
+New York,2023-01,Textbooks,79,12890.55
+New York,2023-02,Apparel and Merchandise,115,3968.49
+New York,2023-02,Art Supplies,92,2743.41
+New York,2023-02,Books (General),30,873.81
+New York,2023-02,Stationery and Supplies,108,997.98
+New York,2023-02,Technology & Accessories,135,67295.55
+New York,2023-02,Textbooks,66,11027.41
+New York,2023-03,Apparel and Merchandise,111,3797.72
+New York,2023-03,Art Supplies,92,2836.49
+New York,2023-03,Books (General),35,879.69
+New York,2023-03,Stationery and Supplies,115,1083.69
+New York,2023-03,Technology & Accessories,113,57534.76
+New York,2023-03,Textbooks,81,13831.81
+New York,2023-04,Apparel and Merchandise,126,3990.35
+New York,2023-04,Art Supplies,98,3081.34
+New York,2023-04,Books (General),45,1238.31
+New York,2023-04,Stationery and Supplies,128,1232.5
+New York,2023-04,Technology & Accessories,141,74740.76
+New York,2023-04,Textbooks,82,12890.73
+New York,2023-05,Apparel and Merchandise,108,3714.94
+New York,2023-05,Art Supplies,83,2508.66
+New York,2023-05,Books (General),44,1421.94
+New York,2023-05,Stationery and Supplies,125,1269.58
+New York,2023-05,Technology & Accessories,143,79564.27
+New York,2023-05,Textbooks,79,12891.34
+New York,2023-06,Apparel and Merchandise,102,3433.28
+New York,2023-06,Art Supplies,112,3329.85
+New York,2023-06,Books (General),39,980.92
+New York,2023-06,Stationery and Supplies,106,1096.69
+New York,2023-06,Technology & Accessories,126,57314.28
+New York,2023-06,Textbooks,99,17310.88
+New York,2023-07,Apparel and Merchandise,125,3881.48
+New York,2023-07,Art Supplies,98,3084.15
+New York,2023-07,Books (General),44,1259.29
+New York,2023-07,Stationery and Supplies,110,1125.53
+New York,2023-07,Technology & Accessories,144,64165.11
+New York,2023-07,Textbooks,101,17303.24
+New York,2023-08,Apparel and Merchandise,115,3817.6
+New York,2023-08,Art Supplies,98,2606.8
+New York,2023-08,Books (General),37,1002.21
+New York,2023-08,Stationery and Supplies,108,1054.54
+New York,2023-08,Technology & Accessories,128,61544.02
+New York,2023-08,Textbooks,105,19397.05
+New York,2023-09,Apparel and Merchandise,107,3604.64
+New York,2023-09,Art Supplies,88,2664.91
+New York,2023-09,Books (General),40,1121.55
+New York,2023-09,Stationery and Supplies,126,1297.67
+New York,2023-09,Technology & Accessories,122,63033.75
+New York,2023-09,Textbooks,100,17474.36
+New York,2023-10,Apparel and Merchandise,129,4379.89
+New York,2023-10,Art Supplies,83,2680.19
+New York,2023-10,Books (General),51,1279.74
+New York,2023-10,Stationery and Supplies,105,1071.24
+New York,2023-10,Technology & Accessories,128,60464.14
+New York,2023-10,Textbooks,90,15220.52
+New York,2023-11,Apparel and Merchandise,121,3947.06
+New York,2023-11,Art Supplies,98,2800.8
+New York,2023-11,Books (General),50,1441.07
+New York,2023-11,Stationery and Supplies,114,1103.01
+New York,2023-11,Technology & Accessories,118,51985.93
+New York,2023-11,Textbooks,105,18349.46
+New York,2023-12,Apparel and Merchandise,92,2699.35
+New York,2023-12,Art Supplies,102,3081.4900000000002
+New York,2023-12,Books (General),33,991.72
+New York,2023-12,Stationery and Supplies,121,1253.22
+New York,2023-12,Technology & Accessories,119,48149.590000000004
+New York,2023-12,Textbooks,112,19729.29
+New York,2024-01,Apparel and Merchandise,132,4643.96
+New York,2024-01,Art Supplies,99,2946.87
+New York,2024-01,Books (General),35,970.29
+New York,2024-01,Stationery and Supplies,111,1033.49
+New York,2024-01,Technology & Accessories,150,72647.26
+New York,2024-01,Textbooks,72,12064.56
+New York,2024-02,Apparel and Merchandise,97,3231.84
+New York,2024-02,Art Supplies,87,2665.39
+New York,2024-02,Books (General),31,803.57
+New York,2024-02,Stationery and Supplies,114,1074.24
+New York,2024-02,Technology & Accessories,106,53796.4
+New York,2024-02,Textbooks,79,13512.26
+New York,2024-03,Apparel and Merchandise,132,4278.04
+New York,2024-03,Art Supplies,98,3081.34
+New York,2024-03,Books (General),46,1261.75
+New York,2024-03,Stationery and Supplies,130,1243.76
+New York,2024-03,Technology & Accessories,144,75917.41
+New York,2024-03,Textbooks,86,13657.2
+New York,2024-04,Apparel and Merchandise,102,3427.25
+New York,2024-04,Art Supplies,83,2508.66
+New York,2024-04,Books (General),43,1398.5
+New York,2024-04,Stationery and Supplies,123,1258.32
+New York,2024-04,Technology & Accessories,140,78387.62
+New York,2024-04,Textbooks,75,12124.87
+New York,2024-05,Apparel and Merchandise,107,3562.52
+New York,2024-05,Art Supplies,116,3473.48
+New York,2024-05,Books (General),39,980.92
+New York,2024-05,Stationery and Supplies,109,1124.79
+New York,2024-05,Technology & Accessories,129,60483.6
+New York,2024-05,Textbooks,102,17703.68
+New York,2024-06,Apparel and Merchandise,120,3752.24
+New York,2024-06,Art Supplies,94,2940.52
+New York,2024-06,Books (General),44,1259.29
+New York,2024-06,Stationery and Supplies,107,1097.43
+New York,2024-06,Technology & Accessories,141,60995.79
+New York,2024-06,Textbooks,98,16910.44
+New York,2024-07,Apparel and Merchandise,115,3817.6
+New York,2024-07,Art Supplies,98,2606.8
+New York,2024-07,Books (General),37,1002.21
+New York,2024-07,Stationery and Supplies,108,1054.54
+New York,2024-07,Technology & Accessories,128,61544.02
+New York,2024-07,Textbooks,105,19397.05
+New York,2024-08,Apparel and Merchandise,113,3816.98
+New York,2024-08,Art Supplies,92,2767.67
+New York,2024-08,Books (General),44,1249.68
+New York,2024-08,Stationery and Supplies,126,1297.67
+New York,2024-08,Technology & Accessories,123,63861.2
+New York,2024-08,Textbooks,105,18196.21
+New York,2024-09,Apparel and Merchandise,123,4167.55
+New York,2024-09,Art Supplies,79,2577.43
+New York,2024-09,Books (General),47,1151.6100000000001
+New York,2024-09,Stationery and Supplies,105,1071.24
+New York,2024-09,Technology & Accessories,127,59636.69
+New York,2024-09,Textbooks,85,14498.67
+New York,2024-10,Apparel and Merchandise,124,4026.52
+New York,2024-10,Art Supplies,100,2873.59
+New York,2024-10,Books (General),50,1441.07
+New York,2024-10,Stationery and Supplies,119,1142.85
+New York,2024-10,Technology & Accessories,121,52468.45
+New York,2024-10,Textbooks,106,18590.86
+New York,2024-11,Apparel and Merchandise,89,2619.89
+New York,2024-11,Art Supplies,100,3008.7
+New York,2024-11,Books (General),33,991.72
+New York,2024-11,Stationery and Supplies,116,1213.3799999999999
+New York,2024-11,Technology & Accessories,116,47667.07
+New York,2024-11,Textbooks,111,19487.89
+New York,2024-12,Apparel and Merchandise,118,3987.69
+New York,2024-12,Art Supplies,79,2492.74
+New York,2024-12,Books (General),36,965.95
+New York,2024-12,Stationery and Supplies,131,1463.1599999999999
+New York,2024-12,Technology & Accessories,133,63409.92
+New York,2024-12,Textbooks,79,12890.55
+New York,2025-01,Apparel and Merchandise,195,6074.25
+New York,2025-01,Art Supplies,164,5637.51
+New York,2025-01,Books (General),95,2709.24
+New York,2025-01,Stationery and Supplies,222,2232.44
+New York,2025-01,Technology & Accessories,184,106421.77
+New York,2025-01,Textbooks,68,12118.68
+New York,2025-02,Apparel and Merchandise,167,5704.82
+New York,2025-02,Art Supplies,167,5672.71
+New York,2025-02,Books (General),84,2632.14
+New York,2025-02,Stationery and Supplies,209,2067.11
+New York,2025-02,Technology & Accessories,153,78898.62
+New York,2025-02,Textbooks,60,10015.43
+New York,2025-03,Apparel and Merchandise,193,6048.2
+New York,2025-03,Art Supplies,159,6059.55
+New York,2025-03,Books (General),90,3057.04
+New York,2025-03,Stationery and Supplies,259,2516.65
+New York,2025-03,Technology & Accessories,189,88552.07
+New York,2025-03,Textbooks,76,13182.17
+New York,2025-04,Apparel and Merchandise,287,8995.96
+New York,2025-04,Art Supplies,218,7563.22
+New York,2025-04,Books (General),108,3417.1
+New York,2025-04,Stationery and Supplies,314,3144.0499999999997
+New York,2025-04,Technology & Accessories,150,72069.23
+New York,2025-04,Textbooks,129,22462.46
+New York,2025-05,Apparel and Merchandise,290,8335.9
+New York,2025-05,Art Supplies,254,8522.28
+New York,2025-05,Books (General),108,3291.6
+New York,2025-05,Stationery and Supplies,320,3152.92
+New York,2025-05,Technology & Accessories,148,72253.22
+New York,2025-05,Textbooks,137,23796.15
+New York,2025-06,Apparel and Merchandise,272,8253.62
+New York,2025-06,Art Supplies,212,7410.84
+New York,2025-06,Books (General),97,3112.5
+New York,2025-06,Stationery and Supplies,320,3189.73
+New York,2025-06,Technology & Accessories,169,87745.21
+New York,2025-06,Textbooks,146,25480.13
+New York,2025-07,Apparel and Merchandise,172,5586.46
+New York,2025-07,Art Supplies,146,5394.44
+New York,2025-07,Books (General),77,2356.52
+New York,2025-07,Stationery and Supplies,210,2051.64
+New York,2025-07,Technology & Accessories,198,95652.48
+New York,2025-07,Textbooks,93,15934.69
+New York,2025-08,Apparel and Merchandise,168,5208.6
+New York,2025-08,Art Supplies,123,4071.15
+New York,2025-08,Books (General),84,2323.86
+New York,2025-08,Stationery and Supplies,169,1701.3
+New York,2025-08,Technology & Accessories,217,103904.67
+New York,2025-08,Textbooks,100,16567.02
+New York,2025-09,Apparel and Merchandise,168,5408.19
+New York,2025-09,Art Supplies,142,4766.54
+New York,2025-09,Books (General),66,1881.9
+New York,2025-09,Stationery and Supplies,190,1888.52
+New York,2025-09,Technology & Accessories,196,88657.43000000001
+New York,2025-09,Textbooks,99,16994.420000000002
+New York,2025-10,Apparel and Merchandise,288,9428.83
+New York,2025-10,Art Supplies,263,8155.44
+New York,2025-10,Books (General),126,3741.7
+New York,2025-10,Stationery and Supplies,301,3151.72
+New York,2025-10,Technology & Accessories,320,134397.23
+New York,2025-10,Textbooks,156,26366.75
+New York,2025-11,Apparel and Merchandise,172,5483.01
+New York,2025-11,Art Supplies,135,3994.46
+New York,2025-11,Books (General),72,1837.44
+New York,2025-11,Stationery and Supplies,167,1647.02
+New York,2025-11,Technology & Accessories,201,97357.0
+New York,2025-11,Textbooks,100,16622.13
+New York,2025-12,Apparel and Merchandise,201,6538.1
+New York,2025-12,Art Supplies,127,3562.18
+New York,2025-12,Books (General),76,2140.93
+New York,2025-12,Stationery and Supplies,191,2062.97
+New York,2025-12,Technology & Accessories,228,97801.03
+New York,2025-12,Textbooks,97,16167.35
